@@ -1,6 +1,4 @@
-# DRAFT CONTENT OUTLINE
-
-### OBJECTIVES
+### PROJECT OBJECTIVES
 The goal of this project is to create a efficient software system that can match neighbors who need help with nearby volunteers who are willing to help. Some members of our community are at greater risk or may be more impacted by a disaster. The people who can respond to those needs more quickly and efficiently are likely to be those who are living nearby. Volunteers who live nearby better understand the "lay of the land" in their area. They likely won't have to drive as far (if at all) and can combine their errands, which can make the relationship with a neighbor easier to sustain. Volunteers may be able to galvanize additional support from other neighbors. Local volunteers may be able to respond more quickly to a neighbor than a family member who lives on the other side of town. In the case of a pandemic, physical proximity may be less important. However, building relationships with those who are more at-risk or less connected to their neighbors can still lead to a stronger, more resilient community.
 
 ### ESSENTIAL ELEMENTS OF THE SYSTEM
