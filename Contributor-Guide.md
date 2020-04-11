@@ -33,32 +33,33 @@ The technology stack can be summarized as JavaScript with modern development pra
 
 ### Tech Stack Details
 **General Developer Tools and Environment**
-* Node LTS (currently Node 12.X)
-* Yarn
-* Docker (for running service dependencies locally, such as PostgreSQL and Redis)
-* Git/Github following standard Gitflow (for pushing up code, PR to develop branch, and bug tracking)
-* Trello boards to help track status of features and tasks (we might switch to Github at some point for this)
+* **Node** LTS (currently Node 12.X)
+* **Yarn**
+* **Docker** (for running service dependencies locally, such as PostgreSQL and Redis)
+* **Git/Github** following standard Gitflow (for pushing up code, PR to develop branch, and bug tracking)
+* **Trello** boards to help track status of features and tasks (we might switch to Github at some point for this).
 
 **Frontend Choices**
-* React (React native later on for when we get to mobile app development).
-* Grommet v2 (for baseline primitive components).
-* Redux (state management).
-* Redux Sagas (to manage and test side effects in a robust way).
-* Selectors (for memorization of derived state).
-* Styled Components with themes (aka CSS in JavaScript; unique CSS classes generated and de-duplication at compile time).
+* **React** (React native later on for when we get to mobile app development).
+* **Grommet v2** (for baseline primitive components).
+* **Redux** (state management).
+* **Redux Sagas** (to manage and test side effects in a robust way).
+* **Selectors** (for memorization of derived state).
+* **Styled Components** with themes (aka CSS in JavaScript; unique CSS classes generated and de-duplication at compile time).
 
 **API Choices**
-* Hapi (somewhat opinionated to decrease choices, but still scalable and meets most common needs, large open source community, adequate security modules).
-* Joi (defacto validation library for Hapi).
+* **Hapi** (somewhat opinionated to decrease choices, but still scalable and meets most common needs, large open source community, adequate security modules).
+* **Joi** (defacto validation library for Hapi).
 * Other microservices may be incorporated including non-JavaScript, including docker images.
+* We plan on rolling an open source CMS called **Strapi** into our solution.
 
 **Database(s)**
-1. Postgresql is a common-purpose database option that provides both JSON and tabular storage options, and most experienced software engineers know how to work with it.
+1. **Postgresql** is a common-purpose database option that provides both JSON and tabular storage options, and most experienced software engineers know how to work with it.
 * Redis for caching and message queues. Latest previous should have SSL encryption.
 
 **DevOps/Automation**
-* Render is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
-* We are leveraging Cloudflare for a number of capabilities that will help us scale, cache, and secure our hosted instances.
+* **Render** is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
+* We are leveraging **Cloudflare** for a number of capabilities that will help us scale, cache, and secure our hosted instances.
 
 
 
