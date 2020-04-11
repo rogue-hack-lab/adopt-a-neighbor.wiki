@@ -1,4 +1,4 @@
-## PROPOSED DEVELOPMENT ROADMAP
+## DEVELOPMENT ROADMAP
 
 ### Phase I (MVP)
 * A bare-bones **responsively designed webapp** with a header, body, and footer.
