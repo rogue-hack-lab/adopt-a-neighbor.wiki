@@ -1,5 +1,5 @@
 ## Introduction
-Having background on how the project started is helpful. The program was started by a group of five volunteers in Ashland, Oregon and was operational within the first week of inception.  Here is an [article](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) about the Adopt a Neighbor Ashland to get a feel for how the real-world program works and the impact it has on real people's lives during this pandemic.
+Having background on how the project started is helpful. The program was started by a group of five volunteers in Ashland, Oregon and was operational within the first week of inception.  Here is an [article](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) about the [Adopt a Neighbor Ashland](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) to get a feel for how the real-world program works and the impact it has on real people's lives during the Covid-19 pandemic.
 
 ## Less-Technical Support Roles for Volunteers
 * Graphic design / branding
