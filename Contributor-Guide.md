@@ -40,9 +40,6 @@ The technology stack can be summarized as JavaScript with modern development pra
 **API Choices**
 * Hapi (somewhat opinionated to decrease choices, but still scalable and meets most common needs, large open source community, adequate security modules).
 * Joi (defacto validation library for Hapi).
-
-## Getting Started
-A step-by-step guide on how to get your local development environment up and running is COMING SOON!
 * Other microservices may be incorporated including non-JavaScript, including docker images.
 
 **Database(s)**
@@ -52,6 +49,9 @@ A step-by-step guide on how to get your local development environment up and run
 **DevOps/Automation**
 * Render is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
 * We are leveraging Cloudflare for a number of capabilities that will help us scale, cache, and secure our hosted instances.
+
+## Getting Started
+A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account.  Invite yourself to the Rogue Hack Lab Slack account by visiting (Rogue Hack Lab's website)[https://roguehacklab.org/pages/contact/] and looking for the Slack widget, then be sure to join the #adopt-a-neighbor-dev channel.
 
 
 
