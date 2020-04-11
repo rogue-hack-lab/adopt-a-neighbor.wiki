@@ -15,6 +15,9 @@ A step-by-step guide on how to get your local development environment up and run
 * Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform).
 * Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated).
 
+## Developer Roadmap
+Visit the [Developer Roadmap](https://github.com/rogue-hack-lab/adopt-a-neighbor/wiki/Development-Roadmap) to learn more about what we need to build and how we need to phase that work.
+
 ## Development Philosophy and Technology Stack
 The technology stack can be summarized as JavaScript with modern development practices, functional programming concepts, and a preference for proven, maintainable platforms and libraries and the ability to scale the development team in a way that allows all team members to be productive. Here are some of the early key decisions made so far:
 * Automated deployments on check-in to the _develop_ branch, the _master_ branch, and pull requests.
