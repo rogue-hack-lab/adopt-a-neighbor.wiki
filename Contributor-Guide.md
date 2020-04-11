@@ -1,9 +1,19 @@
 ## Introduction
 Having background on how the project started is helpful. The program was started by a group of five volunteers in Ashland, Oregon and was operational within the first week of inception.  Here is an [article](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) about the [Adopt a Neighbor Ashland](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) to get a feel for how the real-world program works and the impact it has on real people's lives during the Covid-19 pandemic.
 
+## Getting Started
+A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account. Invite yourself to the Rogue Hack Lab Slack account by visiting (Rogue Hack Lab's website)[https://roguehacklab.org/pages/contact/] and looking for the Slack widget, then be sure to join the #adopt-a-neighbor-dev channel.
+
 ## Less-Technical Support Roles for Volunteers
+* Help generating representative fake data we can use for demo purposes (since we can't use real people's addresses)
 * Graphic design / branding
-* Setting up new communities with low tech solution
+* Serve as a guinea pig to setup a pretend Adopt a Neighbor community.  Setting up new communities with low tech solution
+* Manual quality assurance and testing
+* Clarifying and improving documentation
+* Managing social media accounts for the overall project
+* Legal assistance (help us by reviewing draft Privacy Policy, Terms and Conditions, and general disclaimers here on the project repository and the public-facing sites.
+* Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform)
+* Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated)
 
 ## Development Philosophy and Technology Stack
 The technology stack can be summarized as JavaScript with modern development practices, functional programming concepts, and a preference for proven, maintainable platforms and libraries and the ability to scale the development team in a way that allows all team members to be productive. Here are some of the early key decisions made so far:
@@ -49,9 +59,6 @@ The technology stack can be summarized as JavaScript with modern development pra
 **DevOps/Automation**
 * Render is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
 * We are leveraging Cloudflare for a number of capabilities that will help us scale, cache, and secure our hosted instances.
-
-## Getting Started
-A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account.  Invite yourself to the Rogue Hack Lab Slack account by visiting (Rogue Hack Lab's website)[https://roguehacklab.org/pages/contact/] and looking for the Slack widget, then be sure to join the #adopt-a-neighbor-dev channel.
 
 
 
