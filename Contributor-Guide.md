@@ -7,7 +7,7 @@ A step-by-step guide on how to get your local development environment up and run
 ## Less-Technical Support Roles for Volunteers
 * Help generating representative fake data we can use for demo purposes (since we can't use real people's addresses)
 * Graphic design / branding
-* Serve as a guinea pig to setup a pretend Adopt a Neighbor community.  Setting up new communities with low tech solution
+* Serve as a guinea pig by trying to setup fake Adopt a Neighbor community with the instructions provided. Start by trying to setup with the low tech solution currently available here: [https://www.adoptneighbor.org/adopt-a-neighbor-replication](https://www.adoptneighbor.org/adopt-a-neighbor-replication).
 * Manual quality assurance and testing
 * Clarifying and improving documentation
 * Managing social media accounts for the overall project
