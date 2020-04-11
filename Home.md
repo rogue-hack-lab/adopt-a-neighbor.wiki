@@ -1,4 +1,4 @@
-## DEVELOPMENT ROADMAP DRAFT
+## PROPOSED DEVELOPMENT ROADMAP
 
 ### Phase I (MVP)
 * A bare-bones responsively designed webapp with a header, body, and footer.
@@ -9,14 +9,14 @@
 * **Adapt and improve documentation** as the system becomes robust and new capabilities are added.
 
 ### Phase II
-* Code the APIs and business logic necessary to accept requests and **securely store the participant registration information in PostgreSQL database** and send an automatic email, phone call, or text message to the user with a temporary token as a mechanism for that user to validate their identity.
-* Once the participant's information is validated and stored, we should have a mechanism that can verify the validity of the address and store a geocode. This geocode will then provide a way to look for nearby matches between volunteers willing to help and neighbors who could use help.  The data modeling and schema is largely understood and a link to that document will be posted here shortly.
-* Automatic notifications to the participant's preferred method of communication (text message, email address, phone number).
-* A cron-job like script that can run an automated "matching algorithm" every five minutes on unmatched participants who have validated their identity.
-* An organizational sponsor of our project who can serve as the legal entity for donated services, and to have a Privacy Policy that holds some water for the privacy laws currently in place in California.  All traffic from EU countries is currently being blocked until we have a more international solution that complies with GDPR for EU citizens. Unfortunately we cannot reliably block traffic from California, so we are going to have to meet their legal standard.  It will make it a lot easier for other communities to bootstrap if they don't have to worry about the privacy and security aspects of the software.
-* The ability for a participant to authenticate and change their information or request a rematch or deactivate themselves.
-* Improvements to the look and feel, including the ability for community organizers to upload or edit more of the information on their page.
-* Multi-language support so that volunteers can start translating the app into different languages.
+* **Code the APIs and business logic** necessary to accept requests and **securely store the participant registration information in PostgreSQL database** and send an automatic email, phone call, or text message to the user with a temporary token as a mechanism for that user to validate their identity.
+* Once the participant's information is validated and stored, we should have a **mechanism that can verify the validity of the address and store a geocode**. This geocode will then provide a way to look for nearby matches between volunteers willing to help and neighbors who could use help.  The data modeling and schema is largely understood and a link to that document will be posted here shortly.
+* **Automatic notifications** to the participant's preferred method of communication (text message, email address, phone number).
+* A cron-job like script that can run an **automated "matching algorithm"** every five minutes on unmatched participants who have validated their identity.
+* An organizational sponsor of our project who can serve as the **legal entity** for donated services, and to have a **Privacy Policy** that holds some water for the privacy laws currently in place in California.  All traffic from EU countries is currently being blocked until we have a more international solution that complies with GDPR for EU citizens. Unfortunately we cannot reliably block traffic from California, so we are going to have to meet their legal standard.  It will make it a lot easier for other communities to bootstrap if they don't have to worry about the privacy and security aspects of the software.
+* The ability for a **participant to authenticate and change their information or request a rematch or deactivate themselves**.
+* **Improvements to the look and feel**, including the ability for community organizers to upload or edit more of the information on their page.
+* **Multi-language support** so that volunteers can start translating the app into different languages.
 
 ### Phase III (Community Self-Signup)
 * A community organizer should be able to easily register a new community and bootstrap their community on the hosted platform we provide at no cost. 
