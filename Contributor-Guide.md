@@ -17,7 +17,7 @@ A step-by-step guide on how to get your local development environment up and run
 
 ## Development Philosophy and Technology Stack
 The technology stack can be summarized as JavaScript with modern development practices, functional programming concepts, and a preference for proven, maintainable platforms and libraries and the ability to scale the development team in a way that allows all team members to be productive. Here are some of the early key decisions made so far:
-* Automated deployments in the cloud for develop, master, and pull requests.
+* Automated deployments on check-in to the _develop_ branch, the _master_ branch, and pull requests.
 * Service-oriented architecture, with microservices only when the overhead makes sense (different engineers working on it, different language, etc).
 * Self encapsulation (aka small, well-encapsulated units) with unit tests.
 * Code quality through automatic linting and code formatting before commit.
