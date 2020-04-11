@@ -1,7 +1,3 @@
-## Development Roadmap
-
-(See here)[link]
-
-## Contributor Guide
-
- (See here)[link]
+## Contents
+* (Development Roadmap)[https://github.com/rogue-hack-lab/adopt-a-neighbor/wiki/Contributor-Guide]
+* Contributor Guide
