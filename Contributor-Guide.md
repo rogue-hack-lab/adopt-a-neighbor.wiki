@@ -40,6 +40,9 @@ The technology stack can be summarized as JavaScript with modern development pra
 **API Choices**
 * Hapi (somewhat opinionated to decrease choices, but still scalable and meets most common needs, large open source community, adequate security modules).
 * Joi (defacto validation library for Hapi).
+
+## Getting Started
+A step-by-step guide on how to get your local development environment up and running is COMING SOON!
 * Other microservices may be incorporated including non-JavaScript, including docker images.
 
 **Database(s)**
