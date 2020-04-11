@@ -2,18 +2,18 @@
 The concept was developed by a group of five volunteers in Ashland, Oregon and was operational within the first week. Here is an [article](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) about the [Adopt a Neighbor Ashland](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) to get a feel for how the real-world program works and the impact it has on real citizens during the Covid-19 pandemic.
 
 ## Getting Started
-A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account. Invite yourself to the Rogue Hack Lab Slack account by visiting [Rogue Hack Lab's website](https://roguehacklab.org/pages/contact/) and looking for the Slack widget to invite yourself.  Once you're into the Rogue Hack Lab's Slack, then be sure to join the #adopt-a-neighbor-dev channel and add the account to all the devices where you have Slack.
+A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account. To begin onboarding, go to the Rogue Hack Lab Slack account by visiting [Rogue Hack Lab's website](https://roguehacklab.org/pages/contact/) and looking for the Slack widget to invite yourself.  Once you're into the Rogue Hack Lab's Slack, then be sure to join the #adopt-a-neighbor-dev channel and add the account to all the devices where you have Slack.
 
 ## Less-Technical Support Roles for Volunteers
-* Help generating representative fake data we can use for demo purposes (since we can't use real people's addresses)
-* Graphic design / branding
+* Help generating representative fake data we can use for demo purposes (since we can't use real people's addresses).
+* Graphic design / branding.
 * Serve as a guinea pig by trying to setup fake Adopt a Neighbor community with the instructions provided. Start by trying to setup with the low tech solution currently available here: [https://www.adoptneighbor.org/adopt-a-neighbor-replication](https://www.adoptneighbor.org/adopt-a-neighbor-replication).
-* Manual quality assurance and testing
-* Clarifying and improving documentation
+* Manual quality assurance and testing.
+* Clarifying and improving documentation.
 * Managing social media accounts for the overall project
 * Legal assistance (help us by reviewing draft Privacy Policy, Terms and Conditions, and general disclaimers here on the project repository and the public-facing sites.
-* Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform)
-* Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated)
+* Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform).
+* Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated).
 
 ## Development Philosophy and Technology Stack
 The technology stack can be summarized as JavaScript with modern development practices, functional programming concepts, and a preference for proven, maintainable platforms and libraries and the ability to scale the development team in a way that allows all team members to be productive. Here are some of the early key decisions made so far:
