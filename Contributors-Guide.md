@@ -19,9 +19,9 @@ The technology stack can be summarized as JavaScript with modern development pra
 * Readable code is verbose code. Don't write abbreviated names for variables and functions.
 * If a module is getting so big, turn it into a directory with an index.js and import the pieces into the index.js.  Example:  my-module-name/index.js, my-module-name/lol-cats.js, my-module-name/lol-cats.spec.js, etc.
 * Since frontend is getting compiled to browser-friendly code anyway, try to co-locate test files next to the files they're testing and let the compiler do the work. This minimizes cognitive overhead and makes it easier to refactor later. 
+***
 
 ### Tech Stack Details
-***
 **General Developer Tools and Environment**
 * Node LTS (currently Node 12.X)
 * Yarn
