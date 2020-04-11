@@ -1,5 +1,3 @@
-## DEVELOPMENT ROADMAP
-
 ### Phase I (MVP)
 * A bare-bones **responsively designed webapp** with a header, body, and footer.
 * An **unauthenticated registration form** that includes quality autocomplete of US-based addresses and pre-validation to improve the quality of the data being submitted. The input form needs to collect the needed information and sent to a community-specific Google Sheet. Once the data is sent to this sheet, the community organizers can run with the low tech solution that has already been documented here: [https://www.adoptneighbor.org/adopt-a-neighbor-replication](https://www.adoptneighbor.org/adopt-a-neighbor-replication).  Because we are not storing the private user data with our system, we can offload that responsibility to protect user privacy to the community organizers.
