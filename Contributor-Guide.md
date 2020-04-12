@@ -58,7 +58,7 @@ The technology stack can be summarized as JavaScript with modern development pra
 
 **Database(s)**
 1. **Postgresql** is a common-purpose database option that provides both JSON and tabular storage options, and most experienced software engineers know how to work with it.
-* Redis for caching and message queues. Latest previous should have SSL encryption.
+* **Redis** for caching and message queues. Latest previous should have SSL encryption.
 
 **DevOps/Automation**
 * **Render** is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
