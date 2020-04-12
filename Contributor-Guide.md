@@ -62,7 +62,7 @@ The technology stack can be summarized as JavaScript with modern development pra
 
 **DevOps/Automation**
 * **Render** is our current platform for continuous automated deployment and will most likely meet most of our needs as we scale out the system.
-* We are leveraging **Cloudflare** for a number of capabilities that will help us scale, cache, and secure our hosted instances.
+* We are leveraging **Cloudflare** for a number of capabilities that will help us scale, cache, and secure our deployed systems.
 
 
 
