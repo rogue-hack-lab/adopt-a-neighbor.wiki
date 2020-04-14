@@ -55,7 +55,7 @@ The technology stack can be summarized as JavaScript with modern development pra
 * **Joi** (defacto validation library for Hapi).
 * Other microservices may be incorporated including non-JavaScript, including docker images.
 * We plan on rolling an open source CMS called **Strapi** into our solution.
-* We should not role our own email SendGrid has a free tier, 100 emails per day, and the full plan is free for the first 30 days.
+* We should not role our own email server for transactional emails. SendGrid has a free tier, 100 emails per day, and the full plan is free for the first 30 days.
 
 **Database(s)**
 1. **Postgresql** is a common-purpose database option that provides both JSON and tabular storage options, and most experienced software engineers know how to work with it.
