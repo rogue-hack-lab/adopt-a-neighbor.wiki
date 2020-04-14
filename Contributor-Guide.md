@@ -13,7 +13,7 @@ A step-by-step guide on how to get your local development environment up and run
 * Managing social media accounts for the overall project.
 * Legal assistance (help us by reviewing draft Privacy Policy, Terms and Conditions, and general disclaimers here on the project repository and the public-facing sites.
 * Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform).
-* Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated).
+* Community Outreach (finding community organizers in other communities and letting them know that the program can be replicated).
 
 ## Developer Roadmap
 Visit the [Developer Roadmap](https://github.com/rogue-hack-lab/adopt-a-neighbor/wiki/Development-Roadmap) to learn more about what we need to build and how we need to phase that work.
