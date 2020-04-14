@@ -10,7 +10,7 @@ A step-by-step guide on how to get your local development environment up and run
 * Serve as a guinea pig by trying to setup fake Adopt a Neighbor community with the instructions provided. Start by trying to setup with the low tech solution currently available here: [https://www.adoptneighbor.org/adopt-a-neighbor-replication](https://www.adoptneighbor.org/adopt-a-neighbor-replication).
 * Manual quality assurance and testing.
 * Clarifying and improving documentation.
-* Managing social media accounts for the overall project
+* Managing social media accounts for the overall project.
 * Legal assistance (help us by reviewing draft Privacy Policy, Terms and Conditions, and general disclaimers here on the project repository and the public-facing sites.
 * Starting, coordinating, and promoting a Go Fund Me campaign for helping pay for the hosting costs (once we're rolling with a viable platform).
 * Community Outreach (finding community organizer in other communities and letting them know that the program can be replicated).
