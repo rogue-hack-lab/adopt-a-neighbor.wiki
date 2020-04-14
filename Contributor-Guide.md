@@ -2,7 +2,7 @@
 The concept was developed by a group of five volunteers in Ashland, Oregon and was operational within the first week. Here is an [article](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) about the [Adopt a Neighbor Ashland](https://mailtribune.com/news/coronavirus/ashlanders-take-to-adopt-a-neighbor-program) to get a feel for how concept works and the impact it has on real citizens during the Covid-19 pandemic.
 
 ## Getting Started
-A step-by-step guide on how to get your local development environment up and running is COMING SOON! Join our development channel in the Rogue Hack Lab's Slack account. To begin onboarding, go to the Rogue Hack Lab Slack account by visiting [Rogue Hack Lab's website](https://roguehacklab.org/pages/contact/) and looking for the Slack widget to invite yourself.  Once you're into the Rogue Hack Lab's Slack, then be sure to join the #adopt-a-neighbor-dev channel.
+A step-by-step guide on how to get your local development environment up and running is ... **COMING SOON**! In the meantime, join our development channel in the Rogue Hack Lab's Slack account. To begin onboarding, go to the Rogue Hack Lab Slack account by visiting [Rogue Hack Lab's website](https://roguehacklab.org/pages/contact/) and looking for the Slack widget to invite yourself.  Once you're into the Rogue Hack Lab's Slack, then be sure to join the #adopt-a-neighbor-dev channel.
 
 ## Less-Technical Support Roles for Volunteers
 * Help generating representative fake data we can use for demo purposes (since we can't use real people's addresses).
